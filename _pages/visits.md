@@ -9,3 +9,6 @@ nav: false
 
 - **Institute of Mathematics, AMSS, Chinese Academy of Sciences**  
   Beijing, China, September 9–12, 2026.
+
+- **Yau Mathematical Sciences Center, Tsinghua University**
+  Beijing, China, December 7–9, 2026.
